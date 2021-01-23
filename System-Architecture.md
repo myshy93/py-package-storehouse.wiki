@@ -15,12 +15,5 @@ Routes:
 Here is the place where the decision are made.
 ### Flows:
 #### 1. Upload package
-Package received in endpoint -> call web-hook for auth   
--> if user is auth -> unpack -> check pkg info -> call pkg info web-hook ->
-
-
-   ->
-
-
--> if user not auth -> return error
+![](https://drive.google.com/file/d/112d77gb6y-W6Mhd-n-G9gftqC5Lp0L_x/view?usp=sharing)
 
