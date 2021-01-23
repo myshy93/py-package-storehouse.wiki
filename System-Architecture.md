@@ -15,5 +15,5 @@ Routes:
 Here is the place where the decision are made.
 ### Flows:
 #### 1. Upload package
-[storehouse-upload-flow.png](https://postimg.cc/cvz2QP3P)
+![](https://i.postimg.cc/N0GtwcjG/storehouse-upload-flow.png)
 
